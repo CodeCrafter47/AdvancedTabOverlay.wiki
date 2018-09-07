@@ -15,11 +15,6 @@ Things you need
 * The AdvancedTabOverlay plugin itself
 * Vault (optional, required to display prefixes, etc.)
 
-Incompatible plguins
---------------------
-
-* ViaVersion
-
 Basic Information
 -----------------
 
