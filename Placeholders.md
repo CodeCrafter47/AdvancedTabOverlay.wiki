@@ -3,6 +3,8 @@ Player bound placeholders
 
 Each player related placeholder comes in two versions: One for the player viewing the tab list on one for a player displayed in the tab list. E.g. to display the players name there is `${viewer name}` and `${player name}`. The first one can be used everywhere, the second one in player slots and filters of player sets.
 
+In addition to the built-in placeholders presented below you can use placeholders provided by [PlaceholderAPI](PlaceholderAPI).
+
 ### Generic player placeholders
 | Viewer Variant | Player Variant
 | ---------------- | --------------------
