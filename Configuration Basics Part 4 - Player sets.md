@@ -80,7 +80,7 @@ playerSets:
   admins: ${player vault_primary_group} == "admin" or ${player vault_primary_group} == "owner"
 ```
 
-To increase readability the complex filter can be split up over multiple lines:
+To increase readability the complex definitions can be split up over multiple lines:
  
 ```yaml
 playerSets:

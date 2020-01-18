@@ -46,6 +46,10 @@ Advanced Configuration
 
 These pages cover some more advanced topics. You can read them in any order. It is however recommended you read the basic topics above before reading any of the advanced pages.
 
+* [Hidden Players](Hidden-Players)
+
+  Learn how to remove vanished players from the tab list.
+
 * [Text Alignment and Cutting Off Long Text](Alignment-and-Long-Text)
 
   Understand how text alignment works and how to cut off long text.

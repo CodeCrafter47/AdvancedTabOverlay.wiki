@@ -66,7 +66,7 @@ customPlaceholders:
 hiddenPlayers: VISIBLE_TO_ADMINS
 
 playerSets:
-  global: all
+  all_players: all
 
 type: FIXED_SIZE
 ```
@@ -105,7 +105,7 @@ components:
 -
 -
 - !players
-  playerSet: global
+  playerSet: all_players
   playerComponent: "${player vault_prefix}${player name}${afk_tag}"
   morePlayersComponent: {text: "&7... and &e${other_count} &7others", icon: "colors/gray.png", ping: 0}
 - !spacer
@@ -113,17 +113,17 @@ components:
 -
 -
 - {text: "&cTime: &6${time H:mm:ss}", icon: "default/clock.png", ping: 0}
-- {text: "&cPlayers: &6${playerset:global size}", icon: "default/players.png", ping: 0}
-- {text: "&cBalance: &6${viewer vault_balance 1.2}", icon: "default/balance.png", ping: 0}
+- {text: "&cPlayers: &6${playerset:all_players size}", icon: "default/players.png", ping: 0}
+- {text: "&cBalance: &6${viewer vault_balance}", icon: "default/balance.png", ping: 0}
 ```
 
 `DYNAMIC_SIZE` Specific Part
 ============================
 
 ```yaml
-playerSet: global
+playerSet: all_players
 
-playerOrder: "vaultGroupInfo,alphabetically"
+playerOrder: "vault_primary_group_weight asc,name"
 
 playerComponent: "${player name}"
 ```
