@@ -12,7 +12,7 @@ Things you need
 
 * A Spigot server (version 1.8 to 1.13)
 * ProtocolLib (latest version)
-* The AdvancedTabOverlay plugin itself
+* The AdvancedTabOverlay plugin itself ([dev-builds on my jenkins](https://ci.codecrafter47.de/job/AdvancedTabOverlay/))
 * Vault (optional, required to display prefixes, etc.)
 
 Basic Information
