@@ -85,7 +85,7 @@ defaultPing: 1000
 
 components:
 -
-- {text: "&bWelcome", alignment: RIGHT}
+- {right: "&bWelcome"}
 - "${viewer name}"
 -
 -
@@ -121,7 +121,7 @@ defaultPing: 1000
 
 components:
 -
-- {text: '&bWelcome', alignment: RIGHT}
+- {right: '&bWelcome'}
 - '${viewer name}'
 -
 -
@@ -161,7 +161,7 @@ defaultPing: 1000
 
 components:
 -
-- {text: '&bWelcome', alignment: RIGHT}
+- {right: '&bWelcome'}
 - '${viewer name}'
 -
 -
@@ -226,9 +226,9 @@ components:
 - 
 - 
 - 
-- {text: "&e&l━━━━━━━━━━", alignment: CENTER}
-- {text: "&e&lStaff", alignment: CENTER}
-- {text: "&e&l━━━━━━━━━━", alignment: CENTER}
+- {center: "&e&l━━━━━━━━━━"}
+- {center: "&e&lStaff"}
+- {center: "&e&l━━━━━━━━━━"}
 - !players
   playerSet: staff
   playerComponent: "${player name}"
@@ -237,9 +237,9 @@ components:
 -
 -
 -
-- {text: "&e&l━━━━━━━━━━", alignment: CENTER}
-- {text: "&e&lPlayers", alignment: CENTER}
-- {text: "&e&l━━━━━━━━━━", alignment: CENTER}
+- {center: "&e&l━━━━━━━━━━"}
+- {center: "&e&lPlayers"}
+- {center: "&e&l━━━━━━━━━━"}
 - !players
   playerSet: non_staff
   playerComponent: "${player name}"
