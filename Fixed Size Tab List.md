@@ -1,6 +1,15 @@
 This page discusses the `FIXED_SIZE` tab list type.
 Using the `FIXED_SIZE` tab list type enables you to have custom text slots and gives you access to a variety of different layouts.
 
+### Content
+ * [`FIXED_SIZE` Specific Options](#fixed_size-specific-options)
+ * [Getting Started with Components](#getting-started-with-components)
+    * [A Simple Example](#a-simple-example)
+    * [Using Color Codes and Placeholders in Custom Slots](#using-color-codes-and-placeholders-in-custom-slots)
+    * [Changing the Ping and Icon of a Custom Slot](#changing-the-ping-and-icon-of-a-custom-slot)
+    * [Different Icons](#different-icons)
+    * [Text Alignment](#text-alignment)
+
 ### `FIXED_SIZE` Specific Options
 
 First we have a look at the options available specifically for the `FIXED_SIZE` tab list type.

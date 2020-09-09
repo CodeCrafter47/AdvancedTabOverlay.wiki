@@ -1,6 +1,11 @@
 This page shows how to use the _table_ component to customize the layout of
  your tab list.
 
+### Content
+ * [Splitting the tab list into columns](#splitting-the-tab-list-into-columns)
+ * [Using one column only for custom slots](#using-one-column-only-for-custom-slots)
+ * [Group the players by world again](#group-the-players-by-world-again)
+
 ### Splitting the tab list into columns
 
 ![](images/fixed-size-table-ato-1.png)

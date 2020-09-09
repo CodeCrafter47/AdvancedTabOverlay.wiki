@@ -1,6 +1,14 @@
 Now it is time to display players to the tab list.
 This is done using the `!players` component.
 
+### Content
+ * [Using the `!players` component](#using-the-players-component)
+    * [Options of the `!players` Component](#options-of-the-players-component)
+    * [Adding Back our Custom Slots](#adding-back-our-custom-slots)
+    * [Adding Custom Slots at the Bottom](#adding-custom-slots-at-the-bottom)
+    * [Using the `!players` Component Multiple Times](#using-the-players-component-multiple-times)
+ * [Further reading](#further-reading)
+
 ### Using the `!players` component
 
 In the following you see a very simplistic example displaying players on the tab list using the `!players` component.

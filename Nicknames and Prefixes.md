@@ -13,6 +13,12 @@ The following is a very basic way to set the `playerComponent` option:
 playerComponent: "${player name}"
 ```
 
+### Content
+ * [Using `display_name` or `tab_name`](#using-display_name-or-tab_name)
+ * [Using a Plugin Specific Nickname Placeholder](#using-a-plugin-specific-nickname-placeholder)
+ * [Displaying the Prefix from a Permission Plugin](#displaying-the-prefix-from-a-permission-plugin)
+ * [Creating Custom Prefixes for the Tab List](#creating-custom-prefixes-for-the-tab-list)
+
 ### Using `display_name` or `tab_name`
 
 This is a simple as replacing `${player name}` with `${player display_name}` or `${player tab_name}`.

@@ -1,3 +1,17 @@
+### Content
+ * [Player bound placeholders](#player-bound-placeholders)
+    * [Generic player placeholders](#generic-player-placeholders)
+    * [Essentials](#essentials)
+    * [Factions](#factions)
+    * [Multiverse](#multiverse)
+    * [PlayerPoints](#playerpoints)
+    * [SimpleClans](#simpleclans)
+    * [Vault](#vault)
+    * [ASkyBlock](#askyblock)
+    * [PartyAndFriends Clans](#partyandfriends-clans)
+ * [Special placeholders](#special-placeholders)
+    * [Text Transformations](#text-transformations)
+
 ### Player bound placeholders
 
 Each player related placeholder comes in two versions: One for the player viewing the tab list on one for a player displayed in the tab list. E.g. to display the players name there is `${viewer name}` and `${player name}`. The first one can be used everywhere, the second one in player slots and filters of player sets.
@@ -5,7 +19,7 @@ Each player related placeholder comes in two versions: One for the player viewin
 In addition to the built-in placeholders presented below you can use placeholders provided by PlaceholderAPI.
 To learn how to use placeholder from PlaceholderAPI have a look at the [PlaceholderAPI](PlaceholderAPI) page.
 
-##### Generic player placeholders
+#### Generic player placeholders
 | Viewer Variant | Player Variant
 | ---------------- | --------------------
 | `${viewer display_name}` | `${player display_name}`
@@ -27,12 +41,12 @@ To learn how to use placeholder from PlaceholderAPI have a look at the [Placehol
 | `${viewer world}` | `${player world}`
 | `${viewer xp}` | `${player xp}`
 
-##### Essentials
+#### Essentials
 | Viewer Variant | Player Variant
 | ---------------- | --------------------
 | `${viewer essentials_afk}` | `${viewer essentials_afk}` |
 
-##### Factions
+#### Factions
 | Viewer Variant | Player Variant
 | ---------------- | --------------------
 | `${viewer faction_at_current_location}` | `${player faction_at_current_location}`
@@ -43,17 +57,17 @@ To learn how to use placeholder from PlaceholderAPI have a look at the [Placehol
 | `${viewer faction_power}` | `${player faction_power}`
 | `${viewer faction_rank}` | `${player faction_rank}`
 
-##### Multiverse
+#### Multiverse
 | Viewer Variant | Player Variant
 | ---------------- | --------------------
 | `${viewer multiverse_world_alias}` | `${player multiverse_world_alias}`
 
-##### PlayerPoints
+#### PlayerPoints
 | Viewer Variant | Player Variant
 | ---------------- | --------------------
 | `${viewer player_points}` | `${player player_points}`
 
-##### SimpleClans
+#### SimpleClans
 | Viewer Variant | Player Variant
 | ---------------- | --------------------
 | `${viewer SimpleClans_ClanName}` | `${player SimpleClans_ClanName}`
@@ -63,7 +77,7 @@ To learn how to use placeholder from PlaceholderAPI have a look at the [Placehol
 | `${viewer SimpleClans_ClanColorTag}` | `${player SimpleClans_ClanColorTag}`
 | `${viewer SimpleClans_OnlineClanMembers}` | `${player SimpleClans_OnlineClanMembers}`
 
-##### Vault
+#### Vault
 | Viewer Variant | Player Variant
 | ---------------- | --------------------
 | `${viewer vault_balance}` | `${player vault_balance}`
@@ -77,14 +91,14 @@ To learn how to use placeholder from PlaceholderAPI have a look at the [Placehol
 | `${viewer vault_primary_group_prefix}` | `${player vault_primary_group_prefix}`
 | `${viewer vault_suffix}` | `${player vault_suffix}`
 
-##### ASkyBlock
+#### ASkyBlock
 | Viewer Variant | Player Variant
 | ---------------- | --------------------
 | `${viewer askyblock_island_level}` | `${player askyblock_island_level}` |
 | `${viewer askyblock_island_name}` | `${player askyblock_island_name}` |
 | `${viewer askyblock_team_leader}` | `${player askyblock_team_leader}` |
 
-##### PartyAndFriends Clans
+#### PartyAndFriends Clans
 | Viewer Variant | Player Variant
 | ---------------- | --------------------
 | `${viewer paf_clans_clan_name}` | `${player paf_clans_clan_name}` |

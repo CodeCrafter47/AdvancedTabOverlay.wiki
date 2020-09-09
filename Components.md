@@ -1,5 +1,15 @@
 The following components are available:
 
+### Content
+ * [Basic Component/ Single Slot](#basic-component/-single-slot)
+ * [`!animated` Component](#animated-component)
+ * [`!conditional` Component](#conditional-component)
+ * [`!players` Component](#players-component)
+ * [`!players_by_world` Component](#players_by_world-component)
+ * [`!table` Component](#table-component)
+ * [`!spacer` component](#spacer-component)
+ * [`!container` component](#container-component)
+
 1. ### Basic Component/ Single Slot
 
    ```yaml

@@ -1,6 +1,15 @@
 This page provides an overview of the available configuration files and
  directories. It explains what is configured in which file.
 
+### Content
+ * [Directory Structure](#directory-structure)
+    * [`config.yml`:](#config.yml:)
+    * [`tabLists/`](#tablists/)
+    * [`icons/`](#iconfolder)
+ * [Tab List Configuration](#tab-list-configuration)
+    * [Type independent options](#type-independent-options)
+    * [Type Specific Options](#type-specific-options)
+
 ### Directory Structure
 
 On the first startup the plugin creates the default configuration.
@@ -162,8 +171,12 @@ As a result of having two different tab list types, some config options are avai
 * ##### `type`
 
     The `type` option decides on the tab list type.
-    It can be set to `FIXED_SIZE` or `DYNAMIC_SIZE`. Depending on
- which one you choose different type specific config options will be available.
+    It can be set to 
+    - `FIXED_SIZE`,
+    - `DYNAMIC_SIZE` or
+    - `HEADER_FOOTER`.
+    
+    Depending on which one you choose different type specific config options will be available.
 
 #### Type Specific Options
 

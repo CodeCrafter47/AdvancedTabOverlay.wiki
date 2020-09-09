@@ -5,8 +5,15 @@ Expressions are used at various places in the configuration of the plugin. So he
  i.e. a number will be converted to `false` if it is `0` and to `true` in all other cases, a string will be converted to 
  `true` if it equals `"true"` all other strings will be converted to `false`.
 
-Literals
---------
+### Content
+ * [Literals](#literals)
+ * [Placeholders](#placeholders)
+ * [Binary Operators](#binary-operators)
+ * [Parenthesis](#parenthesis)
+ * [Negation](#negation)
+
+### Literals
+
 1. Any number is an expression, so the following are valid expressions. Examples:
    ```
    0
@@ -23,8 +30,7 @@ Literals
 
 3. The boolean literals are `true`, `false` and `all`(same as `true`).
 
-Placeholders:
--------------
+### Placeholders
 
 Any placeholder is a valid expression. See the [full list of placeholders](Placeholders) for more information.
 
@@ -35,8 +41,7 @@ ${viewer uuid}
 ${playerset:global size}
 ```
 
-Binary Operators
-----------------
+### Binary Operators
 
 `<Expression> <Binary Operator> <Expression>` is a valid expression. The following binary operators are available:
 
@@ -64,8 +69,8 @@ ${viewer ping} <= 50
 ${viewer world} == "world" or ${viewer world} == "world_nether"
 ```
 
-Parenthesis
------------
+### Parenthesis
+
 `( <Expression> )` is a valid expression. Parenthesis can be used to prevent ambiguities.
 
 Example:
@@ -73,8 +78,8 @@ Example:
 (${viewer world} == "world" or ${viewer world} == "world_nether") and (${viewer group} == "Admin")
 ```
 
-Negation
---------
+### Negation
+
 You can use `!` to negate boolean expressions.
 
 Examples:

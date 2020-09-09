@@ -3,6 +3,12 @@ The plugin uses player sets to display players and player counts in the tab list
 Whenever you want to display a player count, or display players on the tab list the first step is to create a player set containing these players.
 In the following we will have a look at how to create player sets, and you will see various examples for useful player sets.
 
+### Content
+ * [Creating Player Sets](#creating-player-sets)
+    * [Player on a Specific World](#player-on-a-specific-world)
+    * [Selecting Players by Group](#selecting-players-by-group)
+    * [Selecting Players by Permission](#selecting-players-by-permission)
+
 ### Creating Player Sets
 You can create a player set by editing the `playerSets` section in the tab list configuration file.
 A simple player set containing all players can be created like this:

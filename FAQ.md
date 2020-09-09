@@ -1,3 +1,6 @@
+### Content
+    * [The icons next to the player name in the tab list are not showing up](#the-icons-next-to-the-player-name-in-the-tab-list-are-not-showing-up)
+    * [Players in spectator mode cannot see the custom tab list](#players-in-spectator-mode-cannot-see-the-custom-tab-list)
 
 #### The icons next to the player name in the tab list are not showing up
 

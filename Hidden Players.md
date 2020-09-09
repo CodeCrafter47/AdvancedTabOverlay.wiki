@@ -1,5 +1,11 @@
 It is possible to configure whether vanished players will show up on the tab list and who will be able to see them. You can also modify the appearance of hidden players on the tab list so they can be identified as such.
 
+### Content
+ * [Supported Vanish Plugins](#supported-vanish-plugins)
+ * [Configure who can see Vanished Players](#configure-who-can-see-vanished-players)
+ * [Change the Appearance of Hidden Players](#change-the-appearance-of-hidden-players)
+ * [Change Visibility of Hidden Player per Player Set](#change-visibility-of-hidden-player-per-player-set)
+
 ### Supported Vanish Plugins
 
 For this to work you must be using one of the following vanish plugins:

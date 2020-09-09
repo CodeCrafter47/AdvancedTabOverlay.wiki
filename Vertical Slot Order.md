@@ -2,6 +2,10 @@ Usually AdvancedTabOverlay will fill the slots of the tab list from left to righ
 This is different from how vanilla Minecraft does it: top to bottom then left to right.
 However, there are different options available to change that, which are explained below.
 
+### Content
+ * [Change the Slot Order in the `!players` Component](#change-the-slot-order-in-the-players-component)
+ * [Change the Slot Order using the `!container` Component](#change-the-slot-order-using-the-container-component)
+
 ### Change the Slot Order in the `!players` Component
 
 The `!players` component provides a `fillSlotsVertical` option that can be set to `true` to change the slot order.
