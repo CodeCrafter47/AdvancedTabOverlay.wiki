@@ -10,9 +10,9 @@
     * [ASkyBlock](#askyblock)
     * [PartyAndFriends Clans](#partyandfriends-clans)
  * [Special placeholders](#special-placeholders)
-    * [`${time <format>}`](#time-<format>)
+    * [`${time <format>}`](#time-format)
     * [`${other_count}`](#other_count)
-    * [`${playerset:<name> size}`](#playerset:<name>-size)
+    * [`${playerset:<name> size}`](#playerset:name-size)
     * [`${viewer skin}`](#viewer-skin)
     * [Text Transformations](#text-transformations)
 
