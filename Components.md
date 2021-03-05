@@ -1,7 +1,7 @@
 The following components are available:
 
 ### Content
- * [Basic Component/ Single Slot](#basic-component/-single-slot)
+ * [Basic Component/ Single Slot](#basic-component-single-slot)
  * [`!animated` Component](#animated-component)
  * [`!conditional` Component](#conditional-component)
  * [`!players` Component](#players-component)

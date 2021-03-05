@@ -3,8 +3,8 @@ This page provides an overview of the available configuration files and
 
 ### Content
  * [Directory Structure](#directory-structure)
-    * [`config.yml`:](#config.yml)
-    * [`tabLists/`](#tablists/)
+    * [`config.yml`:](#configyml)
+    * [`tabLists/`](#tablists)
     * [`icons/`](#iconfolder)
  * [Tab List Configuration](#tab-list-configuration)
     * [Type independent options](#type-independent-options)
