@@ -48,7 +48,7 @@ To learn how to use placeholder from PlaceholderAPI have a look at the [Placehol
 #### Essentials
 | Viewer Variant             | Player Variant             |
 | -------------------------- | -------------------------- |
-| `${viewer essentials_afk}` | `${viewer essentials_afk}` |
+| `${viewer essentials_afk}` | `${player essentials_afk}` |
 
 #### Factions
 | Viewer Variant                          | Player Variant                          |
