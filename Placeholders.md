@@ -1,13 +1,13 @@
 ### Content
  * [Player bound placeholders](#player-bound-placeholders)
     * [Generic player placeholders](#generic-player-placeholders)
-    * [Essentials](#essentials)
+    * [[Essentials](https://www.spigotmc.org/resources/9089/)](#essentials(httpswwwspigotmcorgresources9089))
     * [Factions](#factions)
-    * [Multiverse](#multiverse)
+    * [[Multiverse](https://www.spigotmc.org/resources/390/)](#multiverse(httpswwwspigotmcorgresources390))
     * [PlayerPoints](#playerpoints)
     * [SimpleClans](#simpleclans)
-    * [Vault](#vault)
-    * [ASkyBlock](#askyblock)
+    * [[Vault](https://www.spigotmc.org/resources/34315/)](#vault(httpswwwspigotmcorgresources34315))
+    * [[ASkyBlock](https://www.spigotmc.org/resources/1220/)](#askyblock(httpswwwspigotmcorgresources1220))
     * [PartyAndFriends Clans](#partyandfriends-clans)
  * [Special placeholders](#special-placeholders)
     * [`${time <format>}`](#time-format)
@@ -45,7 +45,7 @@ To learn how to use placeholder from PlaceholderAPI have a look at the [Placehol
 | `${viewer world}`                          | `${player world}`                          |
 | `${viewer xp}`                             | `${player xp}`                             |
 
-#### Essentials
+#### [Essentials](https://www.spigotmc.org/resources/9089/)
 | Viewer Variant             | Player Variant             |
 | -------------------------- | -------------------------- |
 | `${viewer essentials_afk}` | `${player essentials_afk}` |
@@ -61,7 +61,7 @@ To learn how to use placeholder from PlaceholderAPI have a look at the [Placehol
 | `${viewer faction_power}`               | `${player faction_power}`               |
 | `${viewer faction_rank}`                | `${player faction_rank}`                |
 
-#### Multiverse
+#### [Multiverse](https://www.spigotmc.org/resources/390/)
 | Viewer Variant                     | Player Variant                     |
 | ---------------------------------- | ---------------------------------- |
 | `${viewer multiverse_world_alias}` | `${player multiverse_world_alias}` |
@@ -81,7 +81,7 @@ To learn how to use placeholder from PlaceholderAPI have a look at the [Placehol
 | `${viewer SimpleClans_ClanColorTag}`      | `${player SimpleClans_ClanColorTag}`      |
 | `${viewer SimpleClans_OnlineClanMembers}` | `${player SimpleClans_OnlineClanMembers}` |
 
-#### Vault
+#### [Vault](https://www.spigotmc.org/resources/34315/)
 | Viewer Variant                         | Player Variant                         |
 | -------------------------------------- | -------------------------------------- |
 | `${viewer vault_balance}`              | `${player vault_balance}`              |
@@ -95,7 +95,7 @@ To learn how to use placeholder from PlaceholderAPI have a look at the [Placehol
 | `${viewer vault_primary_group_prefix}` | `${player vault_primary_group_prefix}` |
 | `${viewer vault_suffix}`               | `${player vault_suffix}`               |
 
-#### ASkyBlock
+#### [ASkyBlock](https://www.spigotmc.org/resources/1220/)
 | Viewer Variant                     | Player Variant                     |
 | ---------------------------------- | ---------------------------------- |
 | `${viewer askyblock_island_level}` | `${player askyblock_island_level}` |
@@ -115,7 +115,7 @@ To learn how to use placeholder from PlaceholderAPI have a look at the [Placehol
 
  * #### `${time <format>}`
  
-   Displays the current time. Example: `${time HH:mm:ss}`. You can find more information about the date format at <https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html>.
+   Displays the current time. Example: `${time HH:mm:ss}`. You can find more information about the date format at https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html.
    
    _Examples:_
    
