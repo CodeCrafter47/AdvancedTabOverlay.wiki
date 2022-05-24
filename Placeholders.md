@@ -1,13 +1,13 @@
 ### Content
  * [Player bound placeholders](#player-bound-placeholders)
     * [Generic player placeholders](#generic-player-placeholders)
-    * [[Essentials](https://www.spigotmc.org/resources/9089/)](#essentials)
+    * [Essentials](#essentials)
     * [Factions](#factions)
-    * [[Multiverse](https://www.spigotmc.org/resources/390/)](#multiverse)
+    * [Multiverse](#multiverse)
     * [PlayerPoints](#playerpoints)
     * [SimpleClans](#simpleclans)
-    * [[Vault](https://www.spigotmc.org/resources/34315/)](#vault)
-    * [[ASkyBlock](https://www.spigotmc.org/resources/1220/)](#askyblock)
+    * [Vault](#vault)
+    * [ASkyBlock](#askyblock)
     * [PartyAndFriends Clans](#partyandfriends-clans)
  * [Special placeholders](#special-placeholders)
     * [`${time <format>}`](#time-format)
@@ -24,6 +24,7 @@ In addition to the built-in placeholders presented below you can use placeholder
 To learn how to use placeholder from PlaceholderAPI have a look at the [PlaceholderAPI](PlaceholderAPI) page.
 
 #### Generic player placeholders
+
 | Viewer Variant                             | Player Variant                             |
 | ------------------------------------------ | ------------------------------------------ |
 | `${viewer display_name}`                   | `${player display_name}`                   |
@@ -45,12 +46,15 @@ To learn how to use placeholder from PlaceholderAPI have a look at the [Placehol
 | `${viewer world}`                          | `${player world}`                          |
 | `${viewer xp}`                             | `${player xp}`                             |
 
-#### [Essentials](https://www.spigotmc.org/resources/9089/)
+#### Essentials
+[Spigot Page](https://www.spigotmc.org/resources/9089/)
+
 | Viewer Variant             | Player Variant             |
 | -------------------------- | -------------------------- |
 | `${viewer essentials_afk}` | `${player essentials_afk}` |
 
 #### Factions
+
 | Viewer Variant                          | Player Variant                          |
 | --------------------------------------- | --------------------------------------- |
 | `${viewer faction_at_current_location}` | `${player faction_at_current_location}` |
@@ -61,17 +65,21 @@ To learn how to use placeholder from PlaceholderAPI have a look at the [Placehol
 | `${viewer faction_power}`               | `${player faction_power}`               |
 | `${viewer faction_rank}`                | `${player faction_rank}`                |
 
-#### [Multiverse](https://www.spigotmc.org/resources/390/)
+#### Multiverse
+[Spigot Page](https://www.spigotmc.org/resources/390)
+
 | Viewer Variant                     | Player Variant                     |
 | ---------------------------------- | ---------------------------------- |
 | `${viewer multiverse_world_alias}` | `${player multiverse_world_alias}` |
 
 #### PlayerPoints
+
 | Viewer Variant            | Player Variant            |
 | ------------------------- | ------------------------- |
 | `${viewer player_points}` | `${player player_points}` |
 
 #### SimpleClans
+
 | Viewer Variant                            | Player Variant                            |
 | ----------------------------------------- | ----------------------------------------- |
 | `${viewer SimpleClans_ClanName}`          | `${player SimpleClans_ClanName}`          |
@@ -81,7 +89,9 @@ To learn how to use placeholder from PlaceholderAPI have a look at the [Placehol
 | `${viewer SimpleClans_ClanColorTag}`      | `${player SimpleClans_ClanColorTag}`      |
 | `${viewer SimpleClans_OnlineClanMembers}` | `${player SimpleClans_OnlineClanMembers}` |
 
-#### [Vault](https://www.spigotmc.org/resources/34315/)
+#### Vault
+[Spigot Page](https://www.spigotmc.org/resources/34315)
+
 | Viewer Variant                         | Player Variant                         |
 | -------------------------------------- | -------------------------------------- |
 | `${viewer vault_balance}`              | `${player vault_balance}`              |
@@ -95,7 +105,9 @@ To learn how to use placeholder from PlaceholderAPI have a look at the [Placehol
 | `${viewer vault_primary_group_prefix}` | `${player vault_primary_group_prefix}` |
 | `${viewer vault_suffix}`               | `${player vault_suffix}`               |
 
-#### [ASkyBlock](https://www.spigotmc.org/resources/1220/)
+#### ASkyBlock
+[Spigot Page](https://www.spigotmc.org/resources/1220)
+
 | Viewer Variant                     | Player Variant                     |
 | ---------------------------------- | ---------------------------------- |
 | `${viewer askyblock_island_level}` | `${player askyblock_island_level}` |
@@ -103,6 +115,7 @@ To learn how to use placeholder from PlaceholderAPI have a look at the [Placehol
 | `${viewer askyblock_team_leader}`  | `${player askyblock_team_leader}`  |
 
 #### PartyAndFriends Clans
+
 | Viewer Variant                                 | Player Variant                                 |
 | ---------------------------------------------- | ---------------------------------------------- |
 | `${viewer paf_clans_clan_name}`                | `${player paf_clans_clan_name}`                |
