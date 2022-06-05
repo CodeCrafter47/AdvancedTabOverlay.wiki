@@ -15,6 +15,7 @@ Custom placeholders can
     * [Alias](#alias)
     * [`!color_animation`](#color_animation)
     * [`!progress_bar`](#progress_bar)
+    * [`!select`](#select)
  * [Useful Custom Placeholders](#useful-custom-placeholders)
     * [The `${afk_tag}` Placeholder](#the-afk_tag-placeholder)
     * [Adding a `${vanish_suffix}` Placeholder](#adding-a-vanish_suffix-placeholder)
@@ -239,12 +240,32 @@ The following types of custom placeholders are available:
 
 6. #### `!color_animation`
 
-    The `!color_animation` custom placeholder allows creating color gradients and rainbow-like animations in a simple way.
+    The `!color_animation` custom placeholder allows creating color gradients, rainbow-like animations and other effects in a simple way.
     It has the following options:
-    
+
+    * ##### `effect`
+
+        Can be one of `rainbow`, `uniformRainbow`, `random`, `wave`, `waveCenter` or `glitter`.
+
     * ##### `colors`
     
         The `colors` is a list of colors used in the animation. A color can be a legacy color code such as `&a` or an rgb color such as `#012345`.
+
+        Needs to be specified for `rainbow`, `uniformRainbow`, `random`, but not the other effects.
+   
+    * ##### `baseColor`
+
+        Base color used for the animation.
+        A color can be a legacy color code such as `&a` or an rgb color such as `#012345`.
+
+        Needs to be specified for `wave`, `waveCenter` and `glitter`, but not the others.
+
+   * ##### `effectColor`
+
+     Highlight color used for the animation.
+     A color can be a legacy color code such as `&a` or an rgb color such as `#012345`.
+
+     Needs to be specified for `wave`, `waveCenter` and `glitter`, but not the others.
     
     * ##### `distance`
     
@@ -252,7 +273,7 @@ The following types of custom placeholders are available:
         
     * ##### `speed`
     
-        Determines how fast the colors move through the text. Can be negative to inverse the direction.
+        Determines how fast the colors move through the text. Can be zero or negative to inverse the direction.
         
     _Schema:_
     ```yaml
@@ -493,7 +514,61 @@ The following types of custom placeholders are available:
         Text to replace the entire progress bar with, if it is full i.e. the progress is 100.
         This is optional. If used this text will be shown instead of the entire bar
         (including the border) when the progress is 100.
-   
+
+8. #### `!select`
+
+    The `!select` custom placeholder can be seen as an enhanced version of the `!switch` custom placeholder.
+    
+    The major difference is that instead of having a `expression` followed by a list of `replacements` do you have the expressions directly within the `replacements` map.
+    
+    _Example:_
+    ```yaml
+    customPlaceholders:
+      color_prefix:
+        !select
+        replacements:
+          ${player permission color.red}: "&c"
+          ${player permission color.green}: "&a"
+        defaultReplacement: "&f"
+    ```
+    
+    * ##### `replacements`
+        
+        The `replacements` options defines a map of different replacements for the `!select` custom placeholder.
+        Unlike the `!switch` custom placeholder does this one have some minor differences. The replacement for the `!select` custom placeholder is selected by
+        1. Evaluating the provided expression within the replacements section and
+        2. Returns the provided value when the defined expression is true or moves on to the next entry or the `defaultReplacement` if it reached the end.
+        
+        _Example:_
+        
+        Assuming you want to return a different color depending on the player's permission, can you use the following code to achieve this:
+        ```yaml
+        replacements:
+          "${player permission color.red}": "&c"
+          "${player permission color.green}": "&a"
+          "${player permission color.white}": "&f"
+        ```
+    
+    * ##### `defaultReplacement`
+        
+        The `defaultReplacement` option defines the replacement text to be used when there is no suitable replacement in the `replacements` map.
+        
+    * ##### `parameters`
+        The optional `parameters` option allows creating a custom placeholder with parameters.
+        Refer to the `!conditional` custom placeholder type for more information.
+    
+    _Schema:_
+    ```yaml
+    <name>:
+      !select
+      parameters: <Number>
+      replacements:
+        <Expression>: <Text>
+        <Expression>: <Text>
+        ...
+      defaultReplacement: <Text>
+    ```
+    
 ### Useful Custom Placeholders
 
 In the following you will find several useful custom placeholders which you can add to your own configuration.
