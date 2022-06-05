@@ -5,6 +5,7 @@ It is possible to configure whether vanished players will show up on the tab lis
  * [Configure who can see Vanished Players](#configure-who-can-see-vanished-players)
  * [Change the Appearance of Hidden Players](#change-the-appearance-of-hidden-players)
  * [Change Visibility of Hidden Player per Player Set](#change-visibility-of-hidden-player-per-player-set)
+ * [For Developers: Add support for your plugin](#for-developers-add-support-for-your-plugin)
 
 ### Supported Vanish Plugins
 
@@ -91,3 +92,8 @@ playerSets:
     filter: all
     hiddenPlayers: VISIBLE
 ```
+
+### For Developers: Add support for your plugin
+
+If you have your own Vanish plugin and would like to have AdvancedTabOverlay support it can it be done easily through the Bukkit API and doesn't require any interaction with the API of the plugin.  
+To add support, simply add a `vanished` metadata object with value `true` to the Player itself. AdvancedTabOverlay should then automatically pick up this information and hide the player from the tab list.
